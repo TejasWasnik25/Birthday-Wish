@@ -1,0 +1,1296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday My Love ❤️</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap"
+        rel="stylesheet">
+
+    <style>
+        :root {
+            --purple: #a77bd7;
+            --dark-purple: #56346f;
+            --pink: #f7b9d6;
+            --light: #fff6fc;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: var(--light);
+            color: #56346f;
+            overflow-x: hidden;
+        }
+
+        section {
+            padding: 85px 0;
+        }
+
+        .script {
+            font-family: 'Great Vibes', cursive;
+        }
+
+        .section-title {
+            font-family: 'Great Vibes', cursive;
+            font-size: 55px;
+            color: #8154a7;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: #997da7;
+            font-size: 13px;
+            margin-bottom: 45px;
+        }
+
+        /* OPENING SCREEN */
+
+        #welcomeScreen {
+            position: fixed;
+            inset: 0;
+            z-index: 9999;
+            background: linear-gradient(135deg, #b38bdf, #f2c1df, #9b79d5);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            transition: opacity 1s, visibility 1s;
+        }
+
+        #welcomeScreen.hide {
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+        }
+
+        .welcome-content {
+            padding: 25px;
+            color: white;
+            animation: welcomeZoom 1.5s ease;
+        }
+
+        .welcome-content h1 {
+            font-family: 'Great Vibes', cursive;
+            font-size: clamp(55px, 10vw, 95px);
+            margin: 20px 0;
+        }
+
+        .welcome-content p {
+            letter-spacing: 3px;
+            font-size: 12px;
+        }
+
+        .open-btn {
+            border: 1px solid white;
+            background: white;
+            color: #80529e;
+            padding: 13px 35px;
+            border-radius: 30px;
+            margin-top: 25px;
+            font-size: 12px;
+            letter-spacing: 2px;
+            transition: .3s;
+        }
+
+        .open-btn:hover {
+            background: transparent;
+            color: white;
+            transform: scale(1.08);
+        }
+
+        @keyframes welcomeZoom {
+            from {
+                opacity: 0;
+                transform: scale(.7);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        /* NAVBAR */
+
+        .navbar {
+            background: rgba(255, 255, 255, .85);
+            backdrop-filter: blur(12px);
+            box-shadow: 0 3px 20px #aa80bd20;
+        }
+
+        .navbar-brand {
+            font-family: 'Great Vibes', cursive;
+            font-size: 35px;
+            color: #8455a8 !important;
+        }
+
+        .nav-link {
+            font-size: 12px;
+            color: #684d7d !important;
+            margin: 0 7px;
+        }
+
+        /* HERO */
+
+        .hero {
+            min-height: 680px;
+            background: linear-gradient(120deg, #c9a5e9, #e9b9e2, #a78bdd);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            width: 100%;
+            padding: 100px 15px;
+        }
+
+        .hero-small {
+            font-size: 12px;
+            letter-spacing: 4px;
+            color: #56346f;
+        }
+
+        .hero h1 {
+            font-family: 'Great Vibes', cursive;
+            font-size: clamp(75px, 12vw, 125px);
+            color: #4f315f;
+            line-height: 1.1;
+            margin: 20px 0 0;
+        }
+
+        .hero h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(30px, 6vw, 55px);
+            color: #58396c;
+        }
+
+        .hero-line {
+            width: 90px;
+            height: 2px;
+            background: #684778;
+            margin: 25px auto;
+        }
+
+        .hero p {
+            color: #694b7a;
+            font-size: 13px;
+        }
+
+        .hero-btn {
+            background: #54356c;
+            color: white;
+            padding: 13px 40px;
+            border: none;
+            margin-top: 20px;
+            letter-spacing: 3px;
+            font-size: 12px;
+            transition: .3s;
+        }
+
+        .hero-btn:hover {
+            background: #8b5bb2;
+            color: white;
+            transform: translateY(-4px);
+        }
+
+        /* BALLOONS */
+
+        .balloon {
+            position: absolute;
+            width: 85px;
+            height: 110px;
+            border-radius: 50% 50% 45% 45%;
+            background: radial-gradient(circle at 30% 25%, #fff, #ffd9ce 35%, #e9a6cb);
+            box-shadow: inset -8px -10px 20px #d88bbd55;
+            animation: floatBalloon 5s ease-in-out infinite;
+            z-index: 1;
+        }
+
+        .balloon:after {
+            content: "";
+            position: absolute;
+            height: 90px;
+            width: 1px;
+            background: #fff9;
+            top: 108px;
+            left: 50%;
+        }
+
+        .balloon.b1 {
+            top: 100px;
+            left: 5%;
+        }
+
+        .balloon.b2 {
+            top: 120px;
+            right: 5%;
+            animation-delay: 1s;
+            background: radial-gradient(circle at 30% 25%, white, #f5d2b6, #e9b4d5);
+        }
+
+        .balloon.b3 {
+            bottom: 60px;
+            left: 12%;
+            width: 70px;
+            height: 90px;
+            background: radial-gradient(circle at 30% 25%, #fff, #d7c2ff, #9e7ddd);
+            animation-delay: 2s;
+        }
+
+        .balloon.b4 {
+            bottom: 40px;
+            right: 13%;
+            width: 75px;
+            height: 100px;
+            background: radial-gradient(circle at 30% 25%, white, #f9d4e9, #d99bd2);
+            animation-delay: 1.5s;
+        }
+
+        @keyframes floatBalloon {
+
+            0%,
+            100% {
+                transform: translateY(0) rotate(-5deg);
+            }
+
+            50% {
+                transform: translateY(-35px) rotate(5deg);
+            }
+        }
+
+        /* FLOATING HEARTS */
+
+        .floating-heart {
+            position: fixed;
+            bottom: -30px;
+            color: #f5a6ce;
+            animation: heartUp linear forwards;
+            z-index: 999;
+            pointer-events: none;
+        }
+
+        @keyframes heartUp {
+            to {
+                transform: translateY(-110vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* QUOTES */
+
+        .quotes-section {
+            background: #fff8fd;
+        }
+
+        .quote-card {
+            background: white;
+            border-radius: 20px;
+            padding: 35px 25px;
+            text-align: center;
+            min-height: 220px;
+            box-shadow: 0 10px 35px #ad7ebc18;
+            transition: .4s;
+            border: 1px solid #f5e5f5;
+        }
+
+        .quote-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px #b58acb35;
+        }
+
+        .quote-card .heart {
+            font-size: 30px;
+        }
+
+        .quote-card p {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 17px;
+            margin-top: 20px;
+            color: #745285;
+        }
+
+        /* QUIZ */
+
+        .quiz-section {
+            background: linear-gradient(135deg, #f5e3f7, #fff4fa);
+        }
+
+        .quiz-box {
+            max-width: 650px;
+            margin: auto;
+            background: white;
+            padding: 40px;
+            border-radius: 25px;
+            box-shadow: 0 15px 45px #9c72b322;
+            text-align: center;
+        }
+
+        .quiz-box h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 23px;
+            margin-bottom: 25px;
+        }
+
+        .quiz-option {
+            display: block;
+            width: 100%;
+            padding: 13px;
+            margin: 12px 0;
+            border: 1px solid #e8d2ed;
+            border-radius: 12px;
+            background: #fff9ff;
+            color: #684778;
+            transition: .3s;
+        }
+
+        .quiz-option:hover {
+            background: #b68bd6;
+            color: white;
+            border-color: #b68bd6;
+        }
+
+        .quiz-option:disabled {
+            opacity: .7;
+        }
+
+        .quiz-result {
+            margin-top: 20px;
+            font-weight: 500;
+        }
+
+        /* SURPRISE GIFTS */
+
+        .surprise-section {
+            background: #fff8fd;
+        }
+
+        .gift-card {
+            background: white;
+            border-radius: 20px;
+            padding: 35px 15px;
+            text-align: center;
+            cursor: pointer;
+            box-shadow: 0 8px 25px #ad7ebc18;
+            transition: .4s;
+            border: 1px solid #f5e5f5;
+        }
+
+        .gift-card:hover {
+            transform: translateY(-10px) rotate(-2deg);
+        }
+
+        .gift-icon {
+            font-size: 65px;
+            animation: giftShake 2s infinite;
+        }
+
+        .gift-card h5 {
+            margin-top: 20px;
+            color: #80569c;
+        }
+
+        @keyframes giftShake {
+
+            0%,
+            100% {
+                transform: rotate(0);
+            }
+
+            25% {
+                transform: rotate(-7deg);
+            }
+
+            75% {
+                transform: rotate(7deg);
+            }
+        }
+
+        /* LOVE LETTER */
+
+        .letter-section {
+            background: linear-gradient(120deg, #e9c9ed, #f9d8e9);
+        }
+
+        .letter-envelope {
+            background: #fffafa;
+            max-width: 550px;
+            margin: auto;
+            padding: 50px 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 15px 45px #855a9c30;
+        }
+
+        .letter-envelope h3 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 45px;
+            color: #a66ab0;
+        }
+
+        .letter-content {
+            display: none;
+            text-align: left;
+            margin-top: 25px;
+            line-height: 2;
+            color: #75567f;
+            animation: welcomeZoom .7s;
+        }
+
+        .letter-content.show {
+            display: block;
+        }
+
+        /* MEMORIES */
+
+        .memory-box {
+            height: 260px;
+            border-radius: 20px;
+            background: linear-gradient(135deg, #d8b7e9, #f6c9df);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+            transition: .4s;
+            overflow: hidden;
+        }
+
+        .memory-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .memory-box:hover {
+            transform: scale(1.03);
+        }
+
+        /* FINAL */
+
+        .final-section {
+            background: linear-gradient(135deg, #ad83d6, #eab9df);
+            color: white;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .final-section h2 {
+            font-family: 'Great Vibes', cursive;
+            font-size: clamp(55px, 10vw, 90px);
+        }
+
+        .final-section p {
+            font-size: 14px;
+            line-height: 2;
+        }
+
+        .final-btn {
+            background: white;
+            color: #875aa5;
+            border: none;
+            border-radius: 30px;
+            padding: 15px 35px;
+            margin-top: 20px;
+            transition: .3s;
+        }
+
+        .final-btn:hover {
+            transform: scale(1.1);
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #583b69;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            font-size: 12px;
+        }
+
+        /* CONFETTI CANVAS */
+
+        #confettiCanvas {
+            position: fixed;
+            inset: 0;
+            z-index: 10000;
+            pointer-events: none;
+        }
+
+        @media(max-width:767px) {
+            .hero {
+                min-height: 620px;
+            }
+
+            .balloon {
+                transform: scale(.7);
+            }
+
+            .quiz-box {
+                padding: 25px 18px;
+            }
+
+            .section-title {
+                font-size: 45px;
+            }
+
+            section {
+                padding: 65px 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <canvas id="confettiCanvas"></canvas>
+
+    <!-- OPENING -->
+
+    <div id="welcomeScreen">
+        <div class="welcome-content">
+            <div style="font-size:55px">🎀 💜 🎂</div>
+            <p>A LITTLE SURPRISE FOR SOMEONE SPECIAL</p>
+            <h1>Hey Beautiful!</h1>
+            <h4>Today is all about you ❤️</h4>
+            <button class="open-btn" onclick="openWebsite()">
+                OPEN YOUR SURPRISE ✨
+            </button>
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+
+    <!-- <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+
+            <a class="navbar-brand" href="#">My Love. ❤️</a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#quotes">Love Quotes</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#quiz">Quiz</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#surprise">Surprises</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#letter">Love Letter</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#memories">Memories</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav> -->
+
+    <!-- HERO -->
+
+    <section class="hero" id="home">
+
+        <div class="balloon b1"></div>
+        <div class="balloon b2"></div>
+        <div class="balloon b3"></div>
+        <div class="balloon b4"></div>
+
+        <div class="hero-content">
+
+            <div class="hero-small">YOU ARE MY MOST BEAUTIFUL REASON TO SMILE</div>
+
+            <h1>Happy Birthday</h1>
+
+            <h2>My Beautiful Princess ❤️</h2>
+
+            <div class="hero-line"></div>
+
+            <p>
+                Today, the universe celebrates the most special person in my life.
+                <br>
+                You deserve all the happiness, love and magic in this world.
+            </p>
+
+            <p><strong>🎂 A special day for someone extraordinary 🎂</strong></p>
+
+            <button class="hero-btn" onclick="document.getElementById('quotes').scrollIntoView()">
+                LET'S CELEBRATE
+            </button>
+
+        </div>
+    </section>
+
+    <!-- QUOTES -->
+
+    <section class="quotes-section" id="quotes">
+
+        <div class="container">
+
+            <h2 class="section-title">A Few Words For You</h2>
+            <p class="section-subtitle">Some feelings are too beautiful for ordinary words. 💗</p>
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="quote-card">
+                        <div class="heart">💗</div>
+                        <p>"You are my favourite notification, my happiest thought and my sweetest dream."</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="quote-card">
+                        <div class="heart">🌸</div>
+                        <p>"If I could choose one person to spend every beautiful moment with, I would always choose
+                            you."</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="quote-card">
+                        <div class="heart">✨</div>
+                        <p>"Your smile makes even my ordinary days feel like a beautiful celebration."</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="quote-card">
+                        <div class="heart">🦋</div>
+                        <p>"You are not just a chapter in my life, you are my favourite story."</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="quote-card">
+                        <div class="heart">🌷</div>
+                        <p>"Every little moment with you becomes a memory I want to keep forever."</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="quote-card">
+                        <div class="heart">❤️</div>
+                        <p>"I don't need a perfect world. Having you in mine is already perfect."</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- QUIZ -->
+
+    <section class="quiz-section" id="quiz">
+
+        <div class="container">
+
+            <h2 class="section-title">How Well Do You Know Us?</h2>
+            <p class="section-subtitle">Let's see how much you remember about our little love story! 💕</p>
+
+            <div class="quiz-box">
+
+                <div style="font-size:50px">💑</div>
+
+                <div id="quizContent">
+
+                    <h3 id="question">What is my favourite thing about you?</h3>
+
+                    <div id="options"></div>
+
+                    <p class="quiz-result" id="quizResult"></p>
+
+                </div>
+
+                <div id="quizScore" style="display:none">
+                    <h2 class="script" style="font-size:55px">You're Amazing! ❤️</h2>
+                    <h4 id="scoreText"></h4>
+                    <p>Our story is my favourite story!</p>
+                    <button class="hero-btn" onclick="restartQuiz()">PLAY AGAIN</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- GIFTS -->
+
+    <section class="surprise-section" id="surprise">
+
+        <div class="container">
+
+            <h2 class="section-title">Little Surprises For You</h2>
+
+            <p class="section-subtitle">Three magical gifts, just for my favourite person! 🎁</p>
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="gift-card" onclick="openGift(1)">
+                        <div class="gift-icon">🎁</div>
+                        <h5>Gift Number One</h5>
+                        <p class="small text-muted">A little reason to smile</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="gift-card" onclick="openGift(2)">
+                        <div class="gift-icon">💝</div>
+                        <h5>Gift Number Two</h5>
+                        <p class="small text-muted">A special confession</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="gift-card" onclick="openGift(3)">
+                        <div class="gift-icon">💍</div>
+                        <h5>Gift Number Three</h5>
+                        <p class="small text-muted">A promise from my heart</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- LOVE LETTER -->
+
+    <section class="letter-section" id="letter">
+
+        <div class="container">
+
+            <h2 class="section-title">A Letter From My Heart</h2>
+            <p class="section-subtitle">Something I wanted to tell you today...</p>
+
+            <div class="letter-envelope">
+
+                <div style="font-size:55px">💌</div>
+
+                <h3>To My Dearest Love</h3>
+
+                <p>I've written something special for you.</p>
+
+                <button class="hero-btn" onclick="openLetter()" id="letterButton">
+                    OPEN MY LETTER 💗
+                </button>
+
+                <div class="letter-content" id="letterContent">
+
+                    <h4 class="script" style="font-size:35px">My Love,</h4>
+
+                    <p>
+                        First of all, a very happy birthday to you, beautiful! ❤️
+                    </p>
+
+                    <p>
+                        I don't know how to put every feeling into words, but I want you to know how special you are to
+                        me. Your smile, your laughter, your little habits and even your silly moments make my world
+                        brighter.
+                    </p>
+
+                    <p>
+                        Thank you for being you. I hope this new year of your life brings you endless happiness,
+                        beautiful opportunities and all the dreams you wish to achieve.
+                    </p>
+
+                    <p>
+                        No matter how many birthdays come and go, I hope I always get the chance to make you smile on
+                        every single one of them.
+                    </p>
+
+                    <h4 class="script text-end" style="font-size:35px">
+                        Forever yours ❤️
+                    </h4>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- MEMORIES -->
+
+    <section id="memories">
+
+        <div class="container">
+
+            <h2 class="section-title">Our Beautiful Memories</h2>
+            <p class="section-subtitle">Every picture tells a little story. 📸</p>
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="memory-box">
+                        <img src="https://placehold.co/600x500/e8c9ef/76508e?text=Our+Memory+1" alt="Memory 1">
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="memory-box">
+                        <img src="https://placehold.co/600x500/f5d3e5/76508e?text=Our+Memory+2" alt="Memory 2">
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="memory-box">
+                        <img src="https://placehold.co/600x500/d9c8f5/76508e?text=Our+Memory+3" alt="Memory 3">
+                    </div>
+                </div>
+
+            </div>
+
+            <p class="text-center mt-4 text-muted small">
+                Replace these sample images with your favourite pictures together. 💕
+            </p>
+
+        </div>
+    </section>
+
+    <!-- FINAL SURPRISE -->
+
+    <section class="final-section">
+
+        <div class="container">
+
+            <div style="font-size:65px">🎂 🎈 💖 🎈 🎂</div>
+
+            <h2>Once Again, Happy Birthday!</h2>
+
+            <h4 style="font-family:'Playfair Display',serif;margin:20px 0">
+                To The Girl Who Owns My Heart ❤️
+            </h4>
+
+            <p>
+                May your days be filled with sunshine,<br>
+                your heart with endless happiness,<br>
+                and your life with beautiful surprises.
+            </p>
+
+            <button class="final-btn" onclick="finalSurprise()">
+                ONE LAST SURPRISE ✨
+            </button>
+
+        </div>
+    </section>
+
+    <footer>
+        Made with endless love ❤️ Just for you.
+        <br><br>
+        © Your Special Birthday Celebration
+    </footer>
+
+    <!-- GIFT MODAL -->
+
+    <div class="modal fade" id="giftModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content text-center p-4" style="border-radius:20px;border:0">
+
+                <div style="font-size:65px" id="giftModalIcon">🎁</div>
+
+                <h3 class="script" style="font-size:40px;color:#a66ab0">
+                    A Little Surprise!
+                </h3>
+
+                <p id="giftMessage" class="mt-3"></p>
+
+                <button class="hero-btn" data-bs-dismiss="modal">CLOSE WITH LOVE ❤️</button>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- FINAL MODAL -->
+
+    <div class="modal fade" id="finalModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content text-center p-4" style="border-radius:25px;border:0">
+
+                <div style="font-size:70px">💖🎂💖</div>
+
+                <h2 class="script" style="font-size:55px;color:#a66ab0">
+                    I Love You!
+                </h2>
+
+                <p style="line-height:2">
+                    You are my favourite person, my sweetest happiness and my most beautiful blessing.
+
+                    <br><br>
+                    Keep smiling, keep shining and never forget how special you are. ❤️
+                </p>
+
+                <h3>Happy Birthday Princess! 👑</h3>
+
+                <button class="hero-btn" data-bs-dismiss="modal">❤️ FOREVER ❤️</button>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+
+        // OPENING CELEBRATION
+
+        function openWebsite() {
+
+            document.getElementById('welcomeScreen').classList.add('hide');
+
+            launchConfetti(250);
+
+            startHearts();
+
+            window.scrollTo(0, 0);
+        }
+
+        // FLOATING HEARTS
+
+        function createHeart() {
+
+            const heart = document.createElement('div');
+
+            heart.className = 'floating-heart';
+
+            heart.innerHTML = ['💗', '💕', '💖', '✨', '🌸'][Math.floor(Math.random() * 5)];
+
+            heart.style.left = Math.random() * 100 + 'vw';
+
+            heart.style.fontSize = (15 + Math.random() * 20) + 'px';
+
+            heart.style.animationDuration = (5 + Math.random() * 5) + 's';
+
+            document.body.appendChild(heart);
+
+            setTimeout(() => heart.remove(), 10000);
+        }
+
+        let heartInterval;
+
+        function startHearts() {
+
+            if (heartInterval) return;
+
+            heartInterval = setInterval(createHeart, 700);
+        }
+
+        // QUIZ
+
+        const questions = [
+
+            {
+                question: "What is my favourite thing about you?",
+                options: ["Your beautiful smile ❤️", "Your cute anger 😜", "Everything about you 💕"],
+                answer: 2
+            },
+
+            {
+                question: "What would I choose for a perfect date?",
+                options: ["A romantic dinner 🍽️", "A long walk together 🌙", "Anything, as long as it's with you 💗"],
+                answer: 2
+            },
+
+            {
+                question: "What makes my day better instantly?",
+                options: ["Your message 📱", "Your smile 😊", "Both of them ❤️"],
+                answer: 2
+            },
+
+            {
+                question: "What is my favourite destination?",
+                options: ["Mountains 🏔️", "Beaches 🌊", "Anywhere with you 💕"],
+                answer: 2
+            },
+
+            {
+                question: "How much do I love you?",
+                options: ["A little", "A lot", "More than words can explain ❤️"],
+                answer: 2
+            }
+
+        ];
+
+        let currentQuestion = 0;
+        let score = 0;
+
+        function showQuestion() {
+
+            const q = questions[currentQuestion];
+
+            document.getElementById('question').innerText = q.question;
+
+            document.getElementById('quizResult').innerText = '';
+
+            const options = document.getElementById('options');
+
+            options.innerHTML = '';
+
+            q.options.forEach((option, index) => {
+
+                const btn = document.createElement('button');
+
+                btn.className = 'quiz-option';
+
+                btn.innerText = option;
+
+                btn.onclick = () => checkAnswer(index);
+
+                options.appendChild(btn);
+
+            });
+
+        }
+
+        function checkAnswer(index) {
+
+            const q = questions[currentQuestion];
+
+            const buttons = document.querySelectorAll('.quiz-option');
+
+            buttons.forEach(btn => btn.disabled = true);
+
+            if (index === q.answer) {
+
+                score++;
+
+                document.getElementById('quizResult').innerText =
+                    'Awww! You know the answer! 💗';
+
+            } else {
+
+                document.getElementById('quizResult').innerText =
+                    'Hehe! Nice try, my love! ❤️';
+
+            }
+
+            setTimeout(() => {
+
+                currentQuestion++;
+
+                if (currentQuestion < questions.length) {
+
+                    showQuestion();
+
+                } else {
+
+                    document.getElementById('quizContent').style.display = 'none';
+
+                    document.getElementById('quizScore').style.display = 'block';
+
+                    document.getElementById('scoreText').innerText =
+                        'Your score: ' + score + ' / ' + questions.length + ' 💕';
+
+                    launchConfetti(100);
+
+                }
+
+            }, 1200);
+
+        }
+
+        function restartQuiz() {
+
+            currentQuestion = 0;
+
+            score = 0;
+
+            document.getElementById('quizContent').style.display = 'block';
+
+            document.getElementById('quizScore').style.display = 'none';
+
+            showQuestion();
+
+        }
+
+        showQuestion();
+
+        // GIFT SURPRISES
+
+        function openGift(number) {
+
+            const messages = {
+
+                1: "🎁 Your first gift is a reminder that you deserve every beautiful thing this world has to offer. Never stop smiling, princess!",
+
+                2: "💝 My little confession: Every day, I find another reason to fall for you. You make my ordinary world extraordinary!",
+
+                3: "💍 My promise: I will always cheer for your dreams, celebrate your happiness and try my best to bring a smile to your face."
+
+            };
+
+            const icons = {
+                1: '🎁',
+                2: '💝',
+                3: '💍'
+            };
+
+            document.getElementById('giftModalIcon').innerText = icons[number];
+
+            document.getElementById('giftMessage').innerText = messages[number];
+
+            new bootstrap.Modal(document.getElementById('giftModal')).show();
+
+            launchConfetti(80);
+
+        }
+
+        // LOVE LETTER
+
+        function openLetter() {
+
+            const content = document.getElementById('letterContent');
+
+            content.classList.toggle('show');
+
+            const button = document.getElementById('letterButton');
+
+            button.innerText = content.classList.contains('show')
+                ? 'CLOSE MY LETTER 💌'
+                : 'OPEN MY LETTER 💗';
+
+        }
+
+        // FINAL SURPRISE
+
+        function finalSurprise() {
+
+            launchConfetti(350);
+
+            for (let i = 0; i < 30; i++) {
+                setTimeout(createHeart, i * 100);
+            }
+
+            new bootstrap.Modal(document.getElementById('finalModal')).show();
+
+        }
+
+        // CONFETTI ANIMATION
+
+        const canvas = document.getElementById('confettiCanvas');
+
+        const ctx = canvas.getContext('2d');
+
+        let confettiParticles = [];
+
+        let animationRunning = false;
+
+        function resizeCanvas() {
+
+            canvas.width = window.innerWidth;
+
+            canvas.height = window.innerHeight;
+
+        }
+
+        resizeCanvas();
+
+        window.addEventListener('resize', resizeCanvas);
+
+        function launchConfetti(amount) {
+
+            const colors = [
+                '#ff8fbd',
+                '#b88be8',
+                '#fff0a6',
+                '#ffffff',
+                '#e7a4d8',
+                '#9575cd'
+            ];
+
+            for (let i = 0; i < amount; i++) {
+
+                confettiParticles.push({
+
+                    x: Math.random() * canvas.width,
+
+                    y: -Math.random() * canvas.height,
+
+                    size: Math.random() * 9 + 4,
+
+                    speed: Math.random() * 4 + 2,
+
+                    angle: Math.random() * 360,
+
+                    rotation: Math.random() * 8 - 4,
+
+                    color: colors[Math.floor(Math.random() * colors.length)]
+
+                });
+
+            }
+
+            if (!animationRunning) {
+
+                animationRunning = true;
+
+                animateConfetti();
+
+            }
+
+        }
+
+        function animateConfetti() {
+
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+            confettiParticles.forEach((p) => {
+
+                p.y += p.speed;
+
+                p.x += Math.sin(p.y / 30) * 1.5;
+
+                p.angle += p.rotation;
+
+                ctx.save();
+
+                ctx.translate(p.x, p.y);
+
+                ctx.rotate(p.angle * Math.PI / 180);
+
+                ctx.fillStyle = p.color;
+
+                ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size);
+
+                ctx.restore();
+
+            });
+
+            confettiParticles = confettiParticles.filter(p => p.y < canvas.height + 20);
+
+            if (confettiParticles.length > 0) {
+
+                requestAnimationFrame(animateConfetti);
+
+            } else {
+
+                animationRunning = false;
+
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+            }
+
+        }
+
+    </script>
+
+</body>
+
+</html>
